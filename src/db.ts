@@ -6,6 +6,3 @@ const pool = new Pool({
 });
 
 export const query = (text: string, params?: any[]) => pool.query(text, params);
-
-const res = await pool.query("SELECT current_database()");
-console.log("Connected to:", res.rows[0].current_database);
